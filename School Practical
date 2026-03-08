@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>MY DAILY SUCCESS PAGE </title>
+	<style>
+	Body { background-color:Black;
+		color:White;}
+	</style>
+</head>
+<body>
+	<h1 style="text-align:center;"><u> MY DAILY SUCCESS PLAN </u></h1>
+	<P style="text-align:center;"> Planning my day helps me to focused, productive, and grateful for every moment </p>
+	<h2 style="text-align:left;"><b> Morning Routine </b></h2>
+	<ol> 
+		<li> Pray and give thanks </li>	
+		<li> Exercise </li>
+		<li>Read something inspiring </li>
+		<li> Practice Code </li>	
+		<li> Eat breakfast </li>	
+	</ol>
+	<h2 style="text-align:right;"><b> Skill i want to learn </b></h2>
+	<ol> 
+		<li> HTML </li>	
+		<li> CSS </li>
+		<li> Javascript </li>
+		<li> Web Design </li>	
+		<li> Cybersecurity </li>	
+	</ol>
+	<div style="text-align:center;">
+	<h2><b> My Favorite things </b></h2> 
+		<li> God </li>	
+		<li> Time </li>
+		<li> Learning </li>
+		<li> Helping People </li>	
+		<li> Sleeping </li>	
+	</div>
+	<footer style="text-align:center;"><b> Copyright 2026 </b></footer>	
+</body>
+</html>
